@@ -9,7 +9,7 @@
 <meta name="apple-mobile-web-app-status-bar-style" content="black-translucent">
 <meta name="mobile-web-app-capable" content="yes">
 <meta name="description" content="Whitetail Kingdom, a hunting game by Mark Waldo Designs.">
-<link rel="canonical" href="https://mwdesigns1987-afk.github.io/whitetail-kingdom/">
+<link rel="canonical" href="https://mwdesigns1987-afk.github.io/whitetail/">
 <link rel="manifest" href="./manifest.webmanifest">
 <link rel="icon" href="./favicon.ico" sizes="any">
 <link rel="icon" type="image/png" sizes="32x32" href="./assets/brand/favicon-32.png">
@@ -19,15 +19,15 @@
 <meta property="og:site_name" content="Whitetail Kingdom">
 <meta property="og:title" content="Whitetail Kingdom">
 <meta property="og:description" content="Whitetail Kingdom, a hunting game by Mark Waldo Designs.">
-<meta property="og:url" content="https://mwdesigns1987-afk.github.io/whitetail-kingdom/">
-<meta property="og:image" content="https://mwdesigns1987-afk.github.io/whitetail-kingdom/assets/brand/og-1200x630.jpg">
+<meta property="og:url" content="https://mwdesigns1987-afk.github.io/whitetail/">
+<meta property="og:image" content="https://mwdesigns1987-afk.github.io/whitetail/assets/brand/og-1200x630.jpg">
 <meta property="og:image:width" content="1200">
 <meta property="og:image:height" content="630">
 <meta property="og:image:alt" content="Whitetail Kingdom by Mark Waldo Designs">
 <meta name="twitter:card" content="summary_large_image">
 <meta name="twitter:title" content="Whitetail Kingdom">
 <meta name="twitter:description" content="Whitetail Kingdom, a hunting game by Mark Waldo Designs.">
-<meta name="twitter:image" content="https://mwdesigns1987-afk.github.io/whitetail-kingdom/assets/brand/og-1200x630.jpg">
+<meta name="twitter:image" content="https://mwdesigns1987-afk.github.io/whitetail/assets/brand/og-1200x630.jpg">
 <style>
 html,body{margin:0;height:100%;width:100%;overflow:hidden;position:fixed;inset:0;overscroll-behavior:none;-webkit-text-size-adjust:100%;-webkit-tap-highlight-color:transparent;background:#0a120c;color:#eef0e6;font-family:-apple-system,system-ui,sans-serif;-webkit-user-select:none;user-select:none;touch-action:none;-webkit-touch-callout:none}
 #c{position:fixed;inset:0;width:100%;height:100%;display:block;touch-action:none}
@@ -64,47 +64,26 @@ body.walking .pedal{display:none}
 #load .pb i{display:block;height:100%;width:0;background:#d4af5a;transition:width .3s}
 #load p{font-family:Palatino,"Palatino Linotype","Book Antiqua",Georgia,serif;font-size:11px;letter-spacing:.14em;color:#eae6e3;opacity:.8;margin:10px 0 0}
 
-#boot{position:fixed;inset:0;z-index:30;display:block;background:
-  radial-gradient(ellipse at 78% 12%, rgba(255,214,150,.9), transparent 36%),
-  radial-gradient(ellipse at 12% 0%, #fffdf6 0%, transparent 34%),
-  linear-gradient(180deg,#fbf7ee 0%,#e5f0d2 24%,#7fb584 58%,#244a36 100%);color:#1c2618;font-family:Palatino,"Palatino Linotype","Book Antiqua",Georgia,serif;overflow:hidden;touch-action:manipulation;-webkit-user-select:none;user-select:none}
+#boot{position:fixed;inset:0;z-index:30;display:flex;flex-direction:column;align-items:center;justify-content:center;background:#070a08;color:#f4efe4;font-family:Palatino,"Palatino Linotype","Book Antiqua",Georgia,serif;overflow:hidden;touch-action:manipulation;-webkit-user-select:none;user-select:none;padding:env(safe-area-inset-top) 0 env(safe-area-inset-bottom)}
 #boot.leaving{opacity:0;transition:opacity .6s ease}
-#boot-vid{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;background:#163024;z-index:0;transition:opacity .45s ease}
-#boot.open #boot-vid,#boot.logo #boot-vid{opacity:0}
-#boot-logo{position:absolute;inset:0;z-index:1;background:
-  radial-gradient(ellipse at 22% 12%, rgba(255,246,214,.96), transparent 42%),
-  radial-gradient(ellipse at 78% 0%, rgba(255,214,140,.55), transparent 36%),
-  linear-gradient(180deg,#f7f8f1 0%,#e4efd4 26%,#a9c992 58%,#4e7a52 100%);
-  opacity:0;transition:opacity .75s ease;pointer-events:none}
-#boot.logo #boot-logo{opacity:1}
-#boot.open #boot-logo{opacity:0}
-#boot-mark,#boot-rifle{position:absolute;pointer-events:none;opacity:0;transition:opacity .45s ease;-webkit-user-drag:none}
-#boot.open #boot-mark{opacity:1}
-#boot.open #boot-rifle{opacity:0}
-#boot-mark{left:0;bottom:0;width:min(52vw,380px);height:auto;max-height:100%;object-fit:contain;object-position:left bottom;z-index:3;filter:brightness(1.12) contrast(1.04) saturate(1.05) drop-shadow(0 18px 22px rgba(20,30,16,.28))}
-#boot-rifle{right:auto;left:6%;bottom:4%;width:min(18vw,120px);height:auto;transform:rotate(-12deg);z-index:2}
-#boot-wordmark{position:absolute;z-index:5;right:12px;left:auto;top:calc(44px + env(safe-area-inset-top));transform:none;width:min(40vw,210px);max-height:15vh;height:auto;object-fit:contain;object-position:right top;pointer-events:none;opacity:0;transition:opacity .4s ease;filter:drop-shadow(0 8px 14px rgba(20,30,16,.18));-webkit-user-drag:none}
-#boot.open #boot-wordmark,#boot.logo #boot-wordmark{opacity:1}
-#boot-art{position:absolute;left:0;right:0;bottom:0;width:100%;height:46%;z-index:1;opacity:0;pointer-events:none}
-#boot.open #boot-art{opacity:1}
-#boot-skip{position:absolute;top:calc(10px + env(safe-area-inset-top));left:calc(12px + env(safe-area-inset-left));right:auto;z-index:6;background:rgba(255,252,245,.92);border:1px solid #c6a35a;color:#1c2618;font:700 12px -apple-system,system-ui,sans-serif;letter-spacing:.12em;text-transform:uppercase;padding:8px 12px;border-radius:16px}
-#boot-skip:active{background:#fff}
-#boot-hint{position:absolute;left:0;right:0;bottom:calc(18px + env(safe-area-inset-bottom));z-index:6;margin:0;text-align:center;pointer-events:none;font:700 13px -apple-system,system-ui,sans-serif;letter-spacing:.22em;text-transform:uppercase;color:#f7f3e6;text-shadow:0 2px 8px #000a}
-#boot.open #boot-hint,#boot.logo #boot-hint{display:none}
-#boot-menu{position:absolute;right:10px;left:auto;width:min(42vw,230px);bottom:calc(16px + env(safe-area-inset-bottom));z-index:5;text-align:left;padding:0;background:transparent;opacity:0;transform:translateY(8px);transition:opacity .4s ease,transform .4s ease;pointer-events:none}
+#boot-hero{width:min(100vw, 70vh, 640px);height:auto;display:block;flex:0 0 auto;pointer-events:none;-webkit-user-drag:none}
+#boot-vid,#boot-logo,#boot-art,#boot-mark,#boot-rifle,#boot-wordmark,#boot-skip{display:none!important}
+#boot-hint{position:relative;z-index:6;margin:16px 0 0;width:max-content;max-width:90vw;text-align:center;pointer-events:none;font:700 13px -apple-system,system-ui,sans-serif;letter-spacing:.18em;text-transform:uppercase;color:#1a140c;background:rgba(244,236,214,.92);border:1px solid #c6a35a;border-radius:999px;padding:12px 18px;box-shadow:0 10px 24px rgba(0,0,0,.35)}
+#boot.open #boot-hint{display:none}
+#boot-menu{position:relative;width:min(86vw,320px);margin:12px auto 0;z-index:5;text-align:center;padding:14px 14px 10px;background:rgba(8,10,8,.78);border:1px solid rgba(212,175,90,.75);border-radius:18px;box-shadow:0 16px 40px rgba(0,0,0,.45);opacity:0;transform:translateY(8px);transition:opacity .4s ease,transform .4s ease;pointer-events:none;backdrop-filter:blur(8px);-webkit-backdrop-filter:blur(8px)}
 #boot.open #boot-menu{opacity:1;transform:none;pointer-events:auto}
-.boot-kicker{margin:0 0 10px;font-size:18px;font-weight:700;letter-spacing:.14em;color:#1c2618;text-shadow:0 1px 0 rgba(255,255,255,.35)}
+.boot-kicker{margin:0 0 10px;font-size:15px;font-weight:700;letter-spacing:.2em;color:#f3e2b0;text-shadow:0 2px 8px #000}
 .boot-choices{display:flex;flex-direction:column;gap:8px}
 .boot-choices button{display:block;width:100%;min-height:48px;padding:12px 12px 10px;border:1px solid #c6a35a;border-radius:14px;background:rgba(255,252,245,.94);color:#1b2416;font:700 13px Palatino,Georgia,serif;letter-spacing:.08em;text-transform:uppercase;box-shadow:0 10px 22px rgba(30,40,20,.12)}
 .boot-choices button small{display:block;margin-top:2px;font:500 10px -apple-system,system-ui,sans-serif;letter-spacing:.02em;text-transform:none;opacity:.65}
 .boot-choices button.last{background:#f0d48a}
 .boot-choices button:active{filter:brightness(1.04)}
-.boot-links{margin:6px 0 0;display:flex;gap:12px}
-.boot-links button{background:none;border:0;color:#1c2618;opacity:.72;font:700 11px Palatino,Georgia,serif;letter-spacing:.12em;text-transform:uppercase;padding:6px 0}
+.boot-links{margin:6px 0 0;display:flex;gap:12px;justify-content:center}
+.boot-links button{background:none;border:0;color:#f3e2b0;opacity:.85;font:700 11px Palatino,Georgia,serif;letter-spacing:.12em;text-transform:uppercase;padding:6px 0}
 .boot-progress{width:160px;height:3px;margin:8px auto 0;background:#1c261822;border-radius:2px;overflow:hidden;opacity:0;transition:opacity .3s}
 #boot-menu.loading .boot-progress{opacity:1}
 #boot-pb{display:block;height:100%;width:0;background:#b8892d;transition:width .3s}
-#boot-status{min-height:16px;margin:8px 0 0;font:500 11px Palatino,Georgia,serif;letter-spacing:.1em;color:#1c2618;opacity:.75}
+#boot-status{min-height:16px;margin:8px 0 0;font:500 11px Palatino,Georgia,serif;letter-spacing:.1em;color:#f3e2b0;opacity:.85}
 .boot-sheet{position:absolute;inset:0;z-index:7;display:none;align-items:center;justify-content:center;background:rgba(244,247,238,.72);padding:24px}
 .boot-sheet:not([hidden]){display:flex}
 .boot-card{width:min(92vw,340px);background:rgba(255,252,245,.97);border:1px solid #c6a35a;border-radius:16px;padding:20px 18px;text-align:center;box-shadow:0 16px 40px rgba(20,30,16,.18)}
@@ -116,14 +95,14 @@ body.hud-min .b:not([data-id="hud"]):not([data-id="back"]):not([data-id="enter"]
 body.hud-min .ns-mm{width:78px;height:78px;opacity:.8}
 html.boot-bypass #boot,html.boot-bypass #boot-tap{display:none!important}
 @media (min-width:800px){
-  #boot-mark{width:min(40vw,480px)}
-  #boot-menu{width:280px}
-  #boot-wordmark{width:240px;max-height:18vh}
+  #boot-hero{width:min(560px, 68vh)}
+  #boot-menu{width:340px}
 }
 @media (max-height:500px) and (orientation:landscape){
-  #boot-mark{width:min(30vw,340px);max-height:100%}
-  #boot-menu{width:250px;bottom:12px}
-  .boot-kicker{font-size:16px}
+  #boot{flex-direction:row;justify-content:center;gap:18px;padding:12px}
+  #boot-hero{width:min(42vw, 90vh)}
+  #boot-menu{width:280px;margin:0}
+  .boot-kicker{font-size:13px}
 }
 </style><script>
 // iPhone: lock page zoom/scroll. Safari ignores user-scalable=no, so block its pinch (gesture*) and double-tap zoom and any page
@@ -135,7 +114,7 @@ html.boot-bypass #boot,html.boot-bypass #boot-tap{display:none!important}
   document.addEventListener('dblclick', stop, o); addEventListener('scroll', () => scrollTo(0, 0));
 })();
 </script>
-  <script type="module" crossorigin src="./js/main-BOJZIOKd.js"></script>
+  <script type="module" crossorigin src="./js/main-BtqoA9VK.js"></script>
   <link rel="modulepreload" crossorigin href="./js/modulepreload-polyfill-B5Qt9EMX.js">
   <link rel="modulepreload" crossorigin href="./js/three.module-B8D21EVV.js">
   <link rel="modulepreload" crossorigin href="./js/gen-C64EKUUM.js">
@@ -150,6 +129,7 @@ html.boot-bypass #boot,html.boot-bypass #boot-tap{display:none!important}
 <body><canvas id="c"></canvas><div id="ui"></div>
 
 <div id="boot" aria-label="Whitetail Kingdom">
+<img id="boot-hero" alt="Whitetail Kingdom" src="./assets/brand/whitetail-kingdom-logo.jpg">
 <video id="boot-vid" playsinline webkit-playsinline muted autoplay preload="auto" disablepictureinpicture disableremoteplayback x-webkit-airplay="deny" poster="./assets/intro/poster.jpg" src="./assets/intro/intro.mp4"></video>
 <div id="boot-logo"></div>
 <svg id="boot-art" viewBox="0 0 800 360" preserveAspectRatio="xMidYMax slice" aria-hidden="true">
@@ -168,9 +148,9 @@ html.boot-bypass #boot,html.boot-bypass #boot-tap{display:none!important}
 <img id="boot-wordmark" alt="Whitetail Kingdom" src="./assets/brand/logo-clear.webp">
 <button type="button" id="boot-skip">Skip</button>
 <button type="button" id="boot-tap" hidden>Tap to play</button>
-<p id="boot-hint">Tap anywhere</p>
+<p id="boot-hint">Tap anywhere to play</p>
 <div id="boot-menu" hidden>
-  <div class="boot-kicker">GO HUNT</div>
+  <div class="boot-kicker">WHITETAIL KINGDOM</div>
   <div class="boot-choices">
     <button type="button" id="boot-flyin">FLY IN<small>Land the Cessna to begin</small></button>
     <button type="button" id="boot-cabin">START AT CABIN<small>On foot at the cabin door</small></button>
@@ -184,17 +164,28 @@ html.boot-bypass #boot,html.boot-bypass #boot-tap{display:none!important}
 </div>
 <div id="boot-sheet" class="boot-sheet" hidden></div>
 </div>
+<audio id="wk-theme" src="./assets/audio/menu/whitetail-kingdom.mp3" loop preload="auto" playsinline></audio>
 <script>
 (() => {
   const q = new URLSearchParams(location.search);
   const bypass = ['shot','cabin','cabininside','cabinfire','walk','drive','fly','nointro','nomenu','novid'].some((k) => q.has(k));
+  const theme = document.getElementById('wk-theme');
+  if (theme) {
+    theme.loop = true;
+    theme.preload = 'auto';
+    theme.volume = 0.92;
+    window.__wkTheme = theme;
+  }
+  const start = () => {
+    if (!theme || window.__wkMuted || window.__wkThemeDone) return;
+    const p = theme.play();
+    if (p && p.catch) p.catch(() => {});
+  };
+  window.__wkStartTheme = start;
   if (bypass) { document.documentElement.classList.add('boot-bypass'); return; }
-  const v = document.getElementById('boot-vid');
-  if (!v) return;
-  v.muted = true; v.playsInline = true;
-  const play = () => v.play().catch(() => {});
-  if (v.readyState >= 2) play(); else v.addEventListener('canplay', play, { once: true });
-  play();
+  // First tap on the logo screen starts the song. Must run in the gesture, before the game script loads.
+  document.addEventListener('pointerdown', start, true);
+  document.addEventListener('touchend', start, true);
 })();
 </script>
 <div id="load"><div class="pb"><i id="pb"></i></div><p id="lt">shaping the land…</p></div></body></html>

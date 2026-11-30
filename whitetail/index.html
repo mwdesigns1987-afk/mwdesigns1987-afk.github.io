@@ -1,0 +1,191 @@
+<!doctype html>
+<html lang="en"><head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,maximum-scale=1,user-scalable=no,viewport-fit=cover">
+<meta name="apple-mobile-web-app-capable" content="yes"><meta name="theme-color" content="#0a120c">
+<title>Whitetail Kingdom</title>
+<meta name="application-name" content="Whitetail Kingdom">
+<meta name="apple-mobile-web-app-title" content="Whitetail Kingdom">
+<meta name="apple-mobile-web-app-status-bar-style" content="black-translucent">
+<meta name="mobile-web-app-capable" content="yes">
+<meta name="description" content="Whitetail Kingdom, a hunting game by Mark Waldo Designs.">
+<link rel="canonical" href="https://mwdesigns1987-afk.github.io/whitetail/">
+<link rel="manifest" href="./manifest.webmanifest">
+<link rel="icon" href="./favicon.ico" sizes="any">
+<link rel="icon" type="image/png" sizes="32x32" href="./assets/brand/favicon-32.png">
+<link rel="icon" type="image/png" sizes="192x192" href="./assets/brand/favicon-192.png">
+<link rel="apple-touch-icon" sizes="180x180" href="./apple-touch-icon.png">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="Whitetail Kingdom">
+<meta property="og:title" content="Whitetail Kingdom">
+<meta property="og:description" content="Whitetail Kingdom, a hunting game by Mark Waldo Designs.">
+<meta property="og:url" content="https://mwdesigns1987-afk.github.io/whitetail/">
+<meta property="og:image" content="https://mwdesigns1987-afk.github.io/whitetail/assets/brand/og-1200x630.jpg">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:image:alt" content="Whitetail Kingdom by Mark Waldo Designs">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="Whitetail Kingdom">
+<meta name="twitter:description" content="Whitetail Kingdom, a hunting game by Mark Waldo Designs.">
+<meta name="twitter:image" content="https://mwdesigns1987-afk.github.io/whitetail/assets/brand/og-1200x630.jpg">
+<style>
+html,body{margin:0;height:100%;width:100%;overflow:hidden;position:fixed;inset:0;overscroll-behavior:none;-webkit-text-size-adjust:100%;-webkit-tap-highlight-color:transparent;background:#0a120c;color:#eef0e6;font-family:-apple-system,system-ui,sans-serif;-webkit-user-select:none;user-select:none;touch-action:none;-webkit-touch-callout:none}
+#c{position:fixed;inset:0;width:100%;height:100%;display:block;touch-action:none}
+#ui,#ui *{touch-action:none;-webkit-user-select:none;user-select:none;-webkit-touch-callout:none}
+#ui{position:fixed;inset:0;pointer-events:none}
+#ui>*{pointer-events:auto}
+.hud{position:absolute;left:calc(14px + env(safe-area-inset-left));top:calc(10px + env(safe-area-inset-top));pointer-events:none!important;text-shadow:0 1px 3px #0008}
+.spd b{font-size:40px;font-weight:700;letter-spacing:-1px}.spd small{font-size:12px;opacity:.75;margin-left:4px}
+.row{display:flex;gap:6px;margin-top:2px}.row span{font-size:12px;font-weight:700;background:#0006;border:1px solid #fff3;border-radius:6px;padding:2px 7px}
+.surf{font-size:11px;opacity:.7;margin-top:4px}
+.bar{position:absolute;right:calc(10px + env(safe-area-inset-right));top:calc(10px + env(safe-area-inset-top));display:flex;gap:6px}
+.b{font:700 12px -apple-system,system-ui;color:#eef0e6;background:#0b120ecc;border:1px solid #ffffff33;border-radius:10px;padding:9px 11px;min-width:48px;backdrop-filter:blur(6px);-webkit-backdrop-filter:blur(6px)}
+.b:active{background:#2d4a36}.b.hide{display:none}
+.b.cta{position:fixed;left:50%;top:auto;bottom:calc(110px + env(safe-area-inset-bottom));transform:translateX(-50%);font:700 15px -apple-system,system-ui;letter-spacing:.04em;padding:13px 28px;border-radius:26px;background:#f3f1e7;color:#151a10;border:0;box-shadow:0 4px 18px #0006}.b.cta:active{background:#d9d6c8}
+.pad{position:absolute;left:calc(18px + env(safe-area-inset-left));bottom:calc(18px + env(safe-area-inset-bottom));width:150px;height:150px;border-radius:50%;background:#0b120e55;border:1px solid #ffffff22;touch-action:none}
+.knob{position:absolute;left:50%;top:50%;width:58px;height:58px;margin:-29px;border-radius:50%;background:#eef0e633;border:1px solid #ffffff55}
+.padhint{position:absolute;bottom:-18px;width:100%;text-align:center;font-size:10px;opacity:.5;pointer-events:none}
+.pedal{position:absolute;bottom:calc(18px + env(safe-area-inset-bottom));display:flex;flex-direction:column;align-items:center;justify-content:center;font:700 13px -apple-system,system-ui;border-radius:14px;border:1px solid #ffffff33;background:#0b120e88;touch-action:none}
+.pedal small{font-size:9px;opacity:.6;font-weight:500;margin-top:2px}
+.gas{right:calc(18px + env(safe-area-inset-right));width:74px;height:120px}
+.brake{right:calc(102px + env(safe-area-inset-right));width:92px;height:74px}
+.pedal.on{background:#2d4a36cc}
+body.walking .pedal{display:none}
+.toast{position:absolute;left:50%;top:22%;transform:translateX(-50%);background:#0b120ecc;border:1px solid #ffffff22;padding:8px 14px;border-radius:10px;font-size:13px;opacity:0;transition:opacity .25s;pointer-events:none!important;white-space:nowrap}
+.toast.on{opacity:1}
+.menu{position:absolute;left:50%;top:50%;transform:translate(-50%,-50%);background:#0b120ef0;border:1px solid #ffffff2a;border-radius:16px;padding:14px;min-width:260px;display:none}
+.menu.on{display:block}.menu h3{margin:0 0 8px;font-size:14px;letter-spacing:.5px}
+.menu button{display:block;width:100%;text-align:left;margin:6px 0;padding:10px 12px;border-radius:10px;border:1px solid #ffffff22;background:#16231b;color:#eef0e6;font:600 13px -apple-system,system-ui}
+.menu button small{display:block;font-weight:400;opacity:.65;font-size:11px;margin-top:2px}
+#load{position:fixed;inset:0;display:flex;flex-direction:column;align-items:center;justify-content:flex-end;background:#0a120c url(./assets/brand/title-bg.webp) center/contain no-repeat;z-index:5;transition:opacity .5s;padding:0 0 calc(36px + env(safe-area-inset-bottom))}
+#load::after{content:"";position:absolute;left:0;right:0;bottom:0;height:22%;background:linear-gradient(transparent,#0a120ce6 72%);pointer-events:none;z-index:0}
+#load .pb,#load p{position:relative;z-index:1}
+#load .pb{width:180px;height:3px;background:#ffffff22;border-radius:2px;overflow:hidden}
+#load .pb i{display:block;height:100%;width:0;background:#d4af5a;transition:width .3s}
+#load p{font-family:Palatino,"Palatino Linotype","Book Antiqua",Georgia,serif;font-size:11px;letter-spacing:.14em;color:#eae6e3;opacity:.8;margin:10px 0 0}
+
+#boot{position:fixed;inset:0;z-index:30;display:flex;flex-direction:column;align-items:center;justify-content:center;background:#070a08;color:#f4efe4;font-family:Palatino,"Palatino Linotype","Book Antiqua",Georgia,serif;overflow:hidden;touch-action:manipulation;-webkit-user-select:none;user-select:none;padding:env(safe-area-inset-top) 0 env(safe-area-inset-bottom)}
+#boot.leaving{opacity:0;transition:opacity .6s ease}
+#boot-hero{width:min(100vw, 70vh, 640px);height:auto;display:block;flex:0 0 auto;pointer-events:none;-webkit-user-drag:none}
+#boot-vid,#boot-logo,#boot-art,#boot-mark,#boot-rifle,#boot-wordmark,#boot-skip{display:none!important}
+#boot-hint{position:relative;z-index:6;margin:16px 0 0;width:max-content;max-width:90vw;text-align:center;pointer-events:none;font:700 13px -apple-system,system-ui,sans-serif;letter-spacing:.18em;text-transform:uppercase;color:#1a140c;background:rgba(244,236,214,.92);border:1px solid #c6a35a;border-radius:999px;padding:12px 18px;box-shadow:0 10px 24px rgba(0,0,0,.35)}
+#boot.open #boot-hint{display:none}
+#boot-menu{position:relative;width:min(86vw,320px);margin:12px auto 0;z-index:5;text-align:center;padding:14px 14px 10px;background:rgba(8,10,8,.78);border:1px solid rgba(212,175,90,.75);border-radius:18px;box-shadow:0 16px 40px rgba(0,0,0,.45);opacity:0;transform:translateY(8px);transition:opacity .4s ease,transform .4s ease;pointer-events:none;backdrop-filter:blur(8px);-webkit-backdrop-filter:blur(8px)}
+#boot.open #boot-menu{opacity:1;transform:none;pointer-events:auto}
+.boot-kicker{margin:0 0 10px;font-size:15px;font-weight:700;letter-spacing:.2em;color:#f3e2b0;text-shadow:0 2px 8px #000}
+.boot-choices{display:flex;flex-direction:column;gap:8px}
+.boot-choices button{display:block;width:100%;min-height:48px;padding:12px 12px 10px;border:1px solid #c6a35a;border-radius:14px;background:rgba(255,252,245,.94);color:#1b2416;font:700 13px Palatino,Georgia,serif;letter-spacing:.08em;text-transform:uppercase;box-shadow:0 10px 22px rgba(30,40,20,.12)}
+.boot-choices button small{display:block;margin-top:2px;font:500 10px -apple-system,system-ui,sans-serif;letter-spacing:.02em;text-transform:none;opacity:.65}
+.boot-choices button.last{background:#f0d48a}
+.boot-choices button:active{filter:brightness(1.04)}
+.boot-links{margin:6px 0 0;display:flex;gap:12px;justify-content:center}
+.boot-links button{background:none;border:0;color:#f3e2b0;opacity:.85;font:700 11px Palatino,Georgia,serif;letter-spacing:.12em;text-transform:uppercase;padding:6px 0}
+.boot-progress{width:160px;height:3px;margin:8px auto 0;background:#1c261822;border-radius:2px;overflow:hidden;opacity:0;transition:opacity .3s}
+#boot-menu.loading .boot-progress{opacity:1}
+#boot-pb{display:block;height:100%;width:0;background:#b8892d;transition:width .3s}
+#boot-status{min-height:16px;margin:8px 0 0;font:500 11px Palatino,Georgia,serif;letter-spacing:.1em;color:#f3e2b0;opacity:.85}
+.boot-sheet{position:absolute;inset:0;z-index:7;display:none;align-items:center;justify-content:center;background:rgba(244,247,238,.72);padding:24px}
+.boot-sheet:not([hidden]){display:flex}
+.boot-card{width:min(92vw,340px);background:rgba(255,252,245,.97);border:1px solid #c6a35a;border-radius:16px;padding:20px 18px;text-align:center;box-shadow:0 16px 40px rgba(20,30,16,.18)}
+.boot-card h2{margin:0 0 12px;font-size:18px;letter-spacing:.16em;color:#8a6a22;text-transform:uppercase}
+.boot-card p{margin:0 0 12px;font:400 13px Palatino,Georgia,serif;line-height:1.45;color:#1c2618}
+.boot-card button{display:block;width:100%;margin:8px 0 0;padding:12px;border:1px solid #d9c48a;border-radius:10px;background:#fff;color:#1c2618;font:700 14px Palatino,Georgia,serif;letter-spacing:.08em}
+body.hud-min .hud .row,body.hud-min .surf,body.hud-min .ns-mmlbl{display:none}
+body.hud-min .b:not([data-id="hud"]):not([data-id="back"]):not([data-id="enter"]):not([data-id="cam"]){display:none}
+body.hud-min .ns-mm{width:78px;height:78px;opacity:.8}
+html.boot-bypass #boot,html.boot-bypass #boot-tap{display:none!important}
+@media (min-width:800px){
+  #boot-hero{width:min(560px, 68vh)}
+  #boot-menu{width:340px}
+}
+@media (max-height:500px) and (orientation:landscape){
+  #boot{flex-direction:row;justify-content:center;gap:18px;padding:12px}
+  #boot-hero{width:min(42vw, 90vh)}
+  #boot-menu{width:280px;margin:0}
+  .boot-kicker{font-size:13px}
+}
+</style><script>
+// iPhone: lock page zoom/scroll. Safari ignores user-scalable=no, so block its pinch (gesture*) and double-tap zoom and any page
+// panning; the game reads pointer events itself (in-game pinch zooms the camera), so nothing it needs is lost.
+(() => { const stop = (e) => e.preventDefault(); const o = { passive: false };
+  for (const t of ['gesturestart', 'gesturechange', 'gestureend']) document.addEventListener(t, stop, o);
+  document.addEventListener('touchmove', (e) => { if (e.target.closest && e.target.closest('.menu, #boot')) return; e.preventDefault(); }, o); // .menu may scroll
+  let last = 0; document.addEventListener('touchend', (e) => { const n = Date.now(); if (n - last < 320 && !(e.target.closest && e.target.closest('button,.pedal,.pad'))) e.preventDefault(); last = n; }, o);
+  document.addEventListener('dblclick', stop, o); addEventListener('scroll', () => scrollTo(0, 0));
+})();
+</script>
+  <script type="module" crossorigin src="./js/main-BtqoA9VK.js"></script>
+  <link rel="modulepreload" crossorigin href="./js/modulepreload-polyfill-B5Qt9EMX.js">
+  <link rel="modulepreload" crossorigin href="./js/three.module-B8D21EVV.js">
+  <link rel="modulepreload" crossorigin href="./js/gen-C64EKUUM.js">
+  <link rel="modulepreload" crossorigin href="./js/meshopt_decoder.module-DD5iGLvj.js">
+  <link rel="modulepreload" crossorigin href="./js/DRACOLoader-BeGZON3M.js">
+  <link rel="modulepreload" crossorigin href="./js/index-BeplHoXv.js">
+  <link rel="modulepreload" crossorigin href="./js/merge-ahqlDkmi.js">
+  <link rel="modulepreload" crossorigin href="./js/index-CFWo4Wud.js">
+  <link rel="modulepreload" crossorigin href="./js/runway-MWcIO9zV.js">
+  <link rel="modulepreload" crossorigin href="./js/walker-CL9ki-vg.js">
+</head>
+<body><canvas id="c"></canvas><div id="ui"></div>
+
+<div id="boot" aria-label="Whitetail Kingdom">
+<img id="boot-hero" alt="Whitetail Kingdom" src="./assets/brand/whitetail-kingdom-logo.jpg">
+<video id="boot-vid" playsinline webkit-playsinline muted autoplay preload="auto" disablepictureinpicture disableremoteplayback x-webkit-airplay="deny" poster="./assets/intro/poster.jpg" src="./assets/intro/intro.mp4"></video>
+<div id="boot-logo"></div>
+<svg id="boot-art" viewBox="0 0 800 360" preserveAspectRatio="xMidYMax slice" aria-hidden="true">
+  <path fill="#1c4030" d="M0 168C70 150 120 188 190 150C250 118 300 150 370 108C450 58 520 96 600 70C680 44 740 88 800 60V360H0Z"/>
+  <path fill="#143628" d="M0 210C90 188 150 230 230 196C310 162 360 200 450 168C540 136 600 176 690 150C750 132 780 160 800 148V360H0Z"/>
+  <path fill="#0e2a1e" d="M18 250l22-78 22 78zm70 8 28-96 28 96zm148-6 20-70 20 70zm250 10 26-92 26 92zm160-4 22-76 22 76z"/>
+  <path fill="#102418" d="M250 248c8-28 18-36 28-40 2 8-2 16-8 20 10 2 16 12 14 22-12 2-22-2-28 4-2-8-6-10-6-6z"/>
+  <path fill="#102418" d="M246 214c6-10 16-14 22-12-2 4-8 6-10 10z"/>
+  <circle cx="268" cy="206" r="3.2" fill="#102418"/>
+  <path fill="#102418" d="M520 236c18-6 34-28 46-36 6 10 4 22-2 30 12-2 26 2 34 12-14 4-24 2-30 10 2 8-4 16-14 16-8-10-18-8-34-32z"/>
+  <path fill="#102418" d="M548 196c2-16 12-24 20-28 2 6-4 12-8 16"/>
+  <circle cx="566" cy="166" r="3.4" fill="#102418"/>
+</svg>
+<img id="boot-mark" alt="" width="496" height="1400" src="./assets/menu/hunter-mark.webp">
+<img id="boot-rifle" alt="" width="870" height="566" src="./assets/menu/remington-700.webp">
+<img id="boot-wordmark" alt="Whitetail Kingdom" src="./assets/brand/logo-clear.webp">
+<button type="button" id="boot-skip">Skip</button>
+<button type="button" id="boot-tap" hidden>Tap to play</button>
+<p id="boot-hint">Tap anywhere to play</p>
+<div id="boot-menu" hidden>
+  <div class="boot-kicker">WHITETAIL KINGDOM</div>
+  <div class="boot-choices">
+    <button type="button" id="boot-flyin">FLY IN<small>Land the Cessna to begin</small></button>
+    <button type="button" id="boot-cabin">START AT CABIN<small>On foot at the cabin door</small></button>
+  </div>
+  <div class="boot-links">
+    <button type="button" id="boot-settings">Settings</button>
+    <button type="button" id="boot-credits">Credits</button>
+  </div>
+  <div class="boot-progress"><i id="boot-pb"></i></div>
+  <p id="boot-status"></p>
+</div>
+<div id="boot-sheet" class="boot-sheet" hidden></div>
+</div>
+<audio id="wk-theme" src="./assets/audio/menu/whitetail-kingdom.mp3" loop preload="auto" playsinline></audio>
+<script>
+(() => {
+  const q = new URLSearchParams(location.search);
+  const bypass = ['shot','cabin','cabininside','cabinfire','walk','drive','fly','nointro','nomenu','novid'].some((k) => q.has(k));
+  const theme = document.getElementById('wk-theme');
+  if (theme) {
+    theme.loop = true;
+    theme.preload = 'auto';
+    theme.volume = 0.92;
+    window.__wkTheme = theme;
+  }
+  const start = () => {
+    if (!theme || window.__wkMuted || window.__wkThemeDone) return;
+    const p = theme.play();
+    if (p && p.catch) p.catch(() => {});
+  };
+  window.__wkStartTheme = start;
+  if (bypass) { document.documentElement.classList.add('boot-bypass'); return; }
+  // First tap on the logo screen starts the song. Must run in the gesture, before the game script loads.
+  document.addEventListener('pointerdown', start, true);
+  document.addEventListener('touchend', start, true);
+})();
+</script>
+<div id="load"><div class="pb"><i id="pb"></i></div><p id="lt">shaping the land…</p></div></body></html>
