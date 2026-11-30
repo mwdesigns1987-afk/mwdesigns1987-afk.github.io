@@ -1,0 +1,11 @@
+All textures CC0 from Poly Haven (polyhaven.com). Resized copies.
+grass: leafy_grass (Poly Haven, CC0) https://polyhaven.com/a/leafy_grass  avg rgb 152,132,90
+litter: forrest_ground_01 (Poly Haven, CC0) https://polyhaven.com/a/forrest_ground_01  avg rgb 146,136,94
+dirt: rocky_trail (Poly Haven, CC0) https://polyhaven.com/a/rocky_trail  avg rgb 147,129,107
+rock: rock_face (Poly Haven, CC0) https://polyhaven.com/a/rock_face  avg rgb 97,70,50
+snow: snow_02 (Poly Haven, CC0) https://polyhaven.com/a/snow_02  avg rgb 166,166,168
+asphalt: asphalt_02 (Poly Haven, CC0) https://polyhaven.com/a/asphalt_02  avg rgb 91,90,85
+gravel: gravel_road (Poly Haven, CC0) https://polyhaven.com/a/gravel_road  avg rgb 122,89,64
+trail: rocky_trail_02 (Poly Haven, CC0) https://polyhaven.com/a/rocky_trail_02  avg rgb 136,108,83
+mud: brown_mud_leaves_01 (Poly Haven, CC0) https://polyhaven.com/a/brown_mud_leaves_01  avg rgb 101,85,52
+moss: mossy_rock (Poly Haven, CC0) https://polyhaven.com/a/mossy_rock  avg rgb 109,107,87

@@ -1,0 +1,31 @@
+{
+  "name": "Whitetail Kingdom",
+  "short_name": "Whitetail Kingdom",
+  "description": "Whitetail Kingdom, a hunting game by Mark Waldo Designs.",
+  "id": "./",
+  "start_url": "./",
+  "scope": "./",
+  "display": "standalone",
+  "background_color": "#0a120c",
+  "theme_color": "#0a120c",
+  "icons": [
+    {
+      "src": "./assets/brand/favicon-192.png",
+      "sizes": "192x192",
+      "type": "image/png",
+      "purpose": "any"
+    },
+    {
+      "src": "./assets/brand/icon-512.png",
+      "sizes": "512x512",
+      "type": "image/png",
+      "purpose": "any"
+    },
+    {
+      "src": "./assets/brand/icon-maskable-512.png",
+      "sizes": "512x512",
+      "type": "image/png",
+      "purpose": "maskable"
+    }
+  ]
+}

@@ -1,0 +1,6 @@
+{
+  "_note": "Mark's gun GLBs (originals, never edited). Keys: r700 | m500 | beretta. Optional per gun: name, axis ('x'|'y'|'z'), flip (true), scale. Guns not listed use the procedural stand-in.",
+  "guns": {
+    "r700": { "file": "remington-700.glb", "name": "Remington 700" }
+  }
+}
